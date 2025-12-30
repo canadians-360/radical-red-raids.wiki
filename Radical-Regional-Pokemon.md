@@ -8,15 +8,15 @@ These are Pokemon that have been given a "regional" form to account for a new ty
 | Beartic | Ice | Fighting | Slush Rush, Snow Cloak, Swift Swim (H) | 95 | 140 | 80 | 70 | 80 | 50 | 515 |
 | Bellossom | Grass | Fairy | Chlorophyll, Shield Dust (H) | 75 | 80 | 95 | 100 | 110 | 50 | 510 |
 | Electivire | Electric | Fighting | Motor Drive, Iron Fist (H) | 75 | 113 | 67 | 105 | 85 | 95 | 540 |
-| Falinks | Bug | Fighting | Battle Armor, Defiant (H) | 75 | 110 | 100 | 60 | 60 | 90 | 495 |
-| Farfetch'd | Fighting | Flying | Keen Eye, Inner Focus, Defiant (H) | 75 | 110 | 70 | 58 | 77 | 65 | 455 |
+| Falinks | Bug | Fighting | Battle Armor, Defiant (H) | 75 | 110 | 100 | 60 | 60 | 75 | 480 |
+| Farfetch'd | Fighting | Flying | Keen Eye, Inner Focus, Defiant (H) | 75 | 100 | 70 | 58 | 77 | 65 | 445 |
 | Golduck | Water | Psychic | Damp, Cloud Nine, Neuroforce (H) | 80 | 82 | 78 | 100 | 80 | 100 | 520 |
 | Gorebyss | Water | Fairy | Dazzling, Regenerator (H) | 55 | 84 | 105 | 104 | 75 | 52 | 475 |
 | Granbull | Fairy | Fighting | Intimidate, Quick Feet, Strong Jaw (H) | 100 | 120 | 75 | 60 | 60 | 55 | 470 |
 | Grapploct | Water | Fighting | Limber, Technician (H) | 80 | 133 | 90 | 70 | 80 | 52 | 505 |
 | Huntail | Water | Dark | Intimidate, Strong Jaw (H) | 55 | 104 | 105 | 94 | 75 | 52 | 485 |
 | Illumise | Bug | Fairy | Oblivious, Prankster, Tinted Lens (H) | 85 | 90 | 75 | 47 | 85 | 100 | 482 |
-| Lapras | Water | Dragon | Water Absorb, Hydration, Hydration (H) | 75 | 95 | 75 | 65 | 79 | 80 | 469 |
+| Lapras | Water | Dragon | Water Absorb, Hydration, Hydration (H) | 130 | 85 | 80 | 85 | 95 | 60 | 535 |
 | Ledian | Bug | Fighting | Swarm, Early Bird, Iron Fist (H) | 55 | 90 | 50 | 55 | 110 | 85 | 445 |
 | Lopunny | Normal | Fighting | Cute Charm, Klutz, Limber (H) | 65 | 86 | 84 | 54 | 96 | 105 | 490 |
 | Lurantis | Grass | Fighting | Leaf Guard, Contrary (H) | 70 | 115 | 90 | 80 | 90 | 55 | 500 |
