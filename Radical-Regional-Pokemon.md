@@ -33,3 +33,63 @@ These are Pokemon that have been given a "regional" form to account for a new ty
 | Tropius | Grass | Dragon | Chlorophyll, Solar Power, Harvest (H) | 99 | 68 | 83 | 92 | 87 | 81 | 510 |
 | Venomoth | Bug | Psychic | Shield Dust, Tinted Lens, Wonder Skin (H) | 70 | 65 | 65 | 95 | 75 | 95 | 465 |
 | Volbeat | Bug | Electric | Illuminate, Swarm, Prankster (H) | 85 | 47 | 75 | 90 | 85 | 100 | 482 |
+
+## Move Pool Changes
+
+**Arbok**: Jawlock (level 44).
+
+**Beartic**: Close Combat (level 1), Ice Hammer (level 65), and Surging Strikes (via tutor).
+
+**Bellossom**: Moonblast (level 1), Quiver Dance (level 1), Fiery Dance (level 64), and Strength Sap (level 67). It also gains tutor access to Triple Axel and Grassy Glide.
+
+**Electivire**: Ion Deluge (level 1), Mach Punch (level 1), Plasma Fists (level 70), and Rising Voltage (via tutor).
+
+**Falinks**: First Impression (level 35).
+
+**Farfetch'd**: First Impression (via egg) and Sacred Sword (level 60).
+
+**Golduck**: Expanding Force and Vacuum Wave (via tutor).
+
+**Gorebyss**: Moonblast (level 47), Coil (level 45), and Flip Turn (via tutor).
+
+**Granbull**: Jawlock (level 47) and Close Combat (level 47).
+
+**Grapploct**: Jet Punch (level 1), Surging Strikes (level 60), Mach Punch (via egg), and Sucker Punch (via egg/tutor).
+
+**Huntail**: Psychic Fangs (level 1), Aqua Fang (level 50), Coil (level 45), Sucker Punch (level 23), and Flip Turn (via tutor).
+
+**Illumise**: Moonblast (level 50), Moonlight (level 19), Wish (level 22), Play Rough (level 43), and Roost (via egg/tutor).
+
+**Lapras**: Dragon Pulse (level 48), Wish (level 58), Boomburst (level 65), Dragon Hammer (level 70), and Outrage (via egg), and Scald (via TM).
+
+**Ledian**: Victory Dance (level 63), First Impression (level 55), Close Combat (level 52), Mach Punch (level 15), Drain Punch (levels 47), and Dual Wingbeat (via tutor).
+
+**Lopunny**: Mach Punch (level 26), Close Combat (level 50), and Triple Axel (via tutor).
+
+**Lurantis**: Close Combat (level 54) and Dual Chop (level 1, tm and tutor).
+
+**Luvdisc**: Moonblast (level 50), Lovely Kiss (level 40), Wish (level 13), Heart Stamp (level 1), and Flip Turn (via tutor).
+
+**Luxray**: Volt Tackle (level 61), Zing Zap (level 52), Sucker Punch (level 40), Nasty Plot (via tutor), and Psychic Fangs (via tutor).
+
+**Masquerain**: Flip Turn (via tutor).
+
+**Meganium**: Moonblast (level 50) and Play Rough (via tutor).
+
+**Mismagius**: Moonblast (level 70) and Poltergeist (via tutor).
+
+**Pincurchin**: Recover (level 30) and Scald (level 38).
+
+**Rapidash**: Fire Lash (level 1) and Jump Kick (level 55).
+
+**Samurott**: Sacred Sword (level 56), Shell Smash (level 80), and Flip Turn (via tutor).
+
+**Sceptile**: Shed Tail (level 1), Dual Chop (level 69) and Scale Shot (level 80 and tutor).
+
+**Sunflora**: Fiery Dance (level 60), Seed Flare (level 50), Flame Burst (level 1), and Mystical Fire (via tutor).
+
+**Tropius**: Dragon Hammer (via egg) Weather Ball (via TM), and Wide Guard (level 30).
+
+**Venomoth**: Morning Sun (via egg).
+
+**Volbeat**: Volt Switch (via TM) and Roost (via egg/tutor).
