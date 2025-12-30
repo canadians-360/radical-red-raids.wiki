@@ -42,19 +42,19 @@ These are Pokemon that have been given a "regional" form to account for a new ty
 
 **Bellossom**: Moonblast (level 1), Quiver Dance (level 1), Fiery Dance (level 64), and Strength Sap (level 67). It also gains tutor access to Triple Axel and Grassy Glide.
 
-**Electivire**: Ion Deluge (level 1), Mach Punch (level 1), Plasma Fists (level 70), and Rising Voltage (via tutor).
+**Electivire**: Mach Punch (level 1), Plasma Fists (level 70), Aura Sphere (via Tutor), and Close Combat (via tutor).
 
-**Falinks**: First Impression (level 35).
+**Falinks**: Leech Life (via TM), Bug Bite (via Tutor), and Cut (via TM).
 
-**Farfetch'd**: First Impression (via egg) and Sacred Sword (level 60).
+**Farfetch'd**: First Impression (via egg), Sacred Sword (level 60), Drill Peck (level 72), Brick Break (via TM).
 
-**Golduck**: Expanding Force and Vacuum Wave (via tutor).
+**Golduck**: Expanding Force and Vacuum Wave (via tutor), Teleport (via TM).
 
 **Gorebyss**: Moonblast (level 47), Coil (level 45), and Flip Turn (via tutor).
 
 **Granbull**: Jawlock (level 47) and Close Combat (level 47).
 
-**Grapploct**: Jet Punch (level 1), Surging Strikes (level 60), Mach Punch (via egg), and Sucker Punch (via egg/tutor).
+**Grapploct**: Jet Punch (level 75), Arm Thrust (level 65), Low Sweep (level 20), Flip Turn (via TM), Mach Punch (via egg), Aqua Jet (via egg), and Sucker Punch (via egg/tutor).
 
 **Huntail**: Psychic Fangs (level 1), Aqua Fang (level 50), Coil (level 45), Sucker Punch (level 23), and Flip Turn (via tutor).
 
