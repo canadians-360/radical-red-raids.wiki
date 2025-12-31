@@ -80,7 +80,7 @@ These are Pokemon that have been given a "regional" form to account for a new ty
 
 **Mismagius**: Moonblast (level 70) and Poltergeist (via tutor).
 
-**Pincurchin**: Recover (level 30) and Scald (level 38).
+**Pincurchin**: Recover (level 30), Scald (level 38) and Bouncy Bubble (level 63).
 
 **Rapidash**: Fire Lash (level 1) and Jump Kick (level 55).
 
