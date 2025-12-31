@@ -2,6 +2,8 @@
 
 These are Pokemon that have been given a "regional" form to account for a new typing or a change in base stats. They likely also have ability and move pool changes.
 
+## Typing, Abilities & Base Stats
+
 | Pokemon | Type 1 | Type 2 | Abilities | HP | Atk | Def | SpA | SpD | Spe | BST |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Arbok | Poison | Dark | Intimidate, Shed Skin, Strong Jaw (H) | 75 | 95 | 75 | 65 | 79 | 80 | 469 |
