@@ -8,7 +8,7 @@ Note: Radical regional Pokemon may have new types or moves in its pool not liste
 * [Johto](#Johto)
 * [Hoenn](#Hoenn)
 
-### Kanto
+## Kanto
 
 | Pokemon | New Ability | New Moves | 
 | :--- | :--- | :--- | 
@@ -69,7 +69,7 @@ Kabutops | NONE | Stone Axe, Sacred Sword
 Aerodactyl | NONE | Headlong Rush
 Snorlax | NONE | Wood Hammer
 
-### Johto
+## Johto
 
 Pokemon | New Ability | New Moves
 -- | -- | --
@@ -106,7 +106,7 @@ Stantler | Reckless | Horn Leech
 Hitmontop | NONE | NONE
 Tyranitar | NONE | NONE
 
-### Hoenn
+## Hoenn
 
 Pokemon | New Ability | New Moves
 -- | -- | --
