@@ -38,9 +38,9 @@ These are Pokemon that have been given a "regional" form to account for a new ty
 
 **Arbok**: Jawlock (level 44).
 
-**Beartic**: Close Combat (level 1), Ice Hammer (level 65), and Surging Strikes (via tutor).
+**Beartic**: Ice Hammer (level 65).
 
-**Bellossom**: Moonblast (level 1), Quiver Dance (level 1), Fiery Dance (level 64), and Strength Sap (level 67). It also gains tutor access to Triple Axel and Grassy Glide.
+**Bellossom**: Fiery Dance (level 64), and Strength Sap (level 67).
 
 **Electivire**: Mach Punch (level 1), Plasma Fists (level 70), Aura Sphere (via Tutor), and Close Combat (via tutor).
 
