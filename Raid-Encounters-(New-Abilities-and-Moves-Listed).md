@@ -19,35 +19,34 @@ Note: Radical regional Pokemon may have new types or moves in its pool not liste
 | :--- | :--- | :--- | 
 Venusaur | NONE | Chloroblast
 Charizard | NONE | Glaive Rush, Fire Lash
-Blastoise | NONE | NONE
-Butterfree | NONE | NONE
-Beedrill | NONE | NONE
-Pidgeot | NONE | NONE
-Fearow | Technician | Double Hit
+Blastoise | NONE | Shell Smash
+Butterfree | NONE | Air Cutter
+Beedrill | NONE |  Megahorn, Gunk Shot
+Pidgeot | NONE | Focus Blast, Hyper Voice
+Fearow | Technician | Double Hit, Brave Bird
 Arbok | Strong Jaw | Jaw Lock
 Pikachu | NONE | Zippy Zap
-Raichu | NONE | NONE
+Raichu | NONE | Calm Mind
 Sandslash | NONE | Spiky Shield
-Sandslash (Alola) | Ice Scales | Spikes, Spiky Shield
+Sandslash (Alola) | Ice Scales | Spikes, Spiky Shield, Ice Shard
 Clefable | NONE | Light of Ruin
-Ninetales (Alola) | Serene Grace | NONE
-Wigglytuff | Sheer Force | Lovely Kiss
+Ninetales (Alola) | Serene Grace | Energy Ball
+Wigglytuff | Sheer Force | Lovely Kiss, Moonblast
 Gloom | NONE | Strength Sap, Apple Acid
 Parasect | NONE | Crab Hammer, Sappy Seed
 Perrserker | NONE | Bullet Punch
-Persian | Berserk | NONE
-Persian (Alola) | Berserk | NONE
+Persian | Berserk | Dazzling Gleam, Surf
+Persian (Alola) | Berserk | Dazzling Gleam, Surf
 Golduck | Neuroforce | NONE
 Primeape | Gorilla Tactics | NONE
-Poliwrath | NONE | Surging Strikes
-Alakazam | NONE | NONE
-Machamp | NONE | NONE
-Victreebel | NONE | NONE
-Tentacruel | NONE | NONE
-Golem (Alola) | Rock Head | Volt Tackle, Heat Crash
-Golem | NONE | Rapid Spin, Headlong Rush
-Rapidash | Speed Boost | Fire Lash
-Slowbro (Galar) | NONE | NONE
+Poliwrath | NONE | Surging Strikes, Flip Turn
+Alakazam | NONE | Hidden Power
+Machamp | NONE | Mach Punch, Drain Punch
+Victreebel | NONE | Gunk Shot
+Tentacruel | NONE | Nasty Plot
+Golem (Alola) | Rock Head | Volt Tackle, Heat Crash, Head Smash
+Golem | NONE | Rapid Spin, Headlong Rush, Head Smash
+Rapidash | Speed Boost | Fire Lash, Jump Kick
 Sirfetch'd | NONE | Sacred Sword, Drill Peck, Brick Break, Roost
 Dodrio | Rock Head | U-Turn
 Dewgong | Ice Scales | Scald
