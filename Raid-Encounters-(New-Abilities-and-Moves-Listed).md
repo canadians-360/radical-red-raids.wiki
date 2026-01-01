@@ -7,6 +7,9 @@ Note: Radical regional Pokemon may have new types or moves in its pool not liste
 * [Kanto](#Kanto)
 * [Johto](#Johto)
 * [Hoenn](#Hoenn)
+* [Sinnoh](#Sinnoh)
+* [Unova](#Unova)
+* [Kalos](#Kalos)
 
 ## Kanto
 
@@ -148,3 +151,85 @@ Cradily | NONE | Power Gem, Sappy Seed
 Armaldo | NONE | First Impression
 Gardevoir | NONE | Ice Beam, Aura Sphere, Recover
 Metagross | NONE | Psyshield Bash
+
+## Sinnoh
+
+Pokemon | New Ability | New Moves
+-- | -- | --
+Torterra | Self Sufficient | Shell Smash, Grav Apple, Sleep Powder
+Infernape | NONE | Pyro Ball
+Empoleon | Competitive | Calm Mind, Nasty Plot
+Kricketune | Technician | NONE
+Roserade | NONE | Apple Acid
+Rampardos | NONE | Accelerock
+Bastiodon | Dauntless Shield | NONE
+Pachirisu | Prankster | NONE
+Buizel | Technician | Surging Strikes
+Cherrim | NONE | Grav Apple
+Ambipom | NONE | NONE
+Drifblim | NONE | NONE
+Honchkrow | NONE | NONE
+Bronzong | NONE | Psyshield Bash
+Chatot | NONE | Play Rough
+Spiritomb | Intimidate | Parting Shot
+Lucario | NONE | NONE
+Drapion | NONE | Wicked Blow
+Toxicroak | NONE | NONE
+Lumineon | Dazzling | NONE
+Abomasnow | NONE | Mountain Gale
+Lickilicky | Unaware | NONE
+Magmortar | Mega Launcher, Quick Draw | Magma Storm, Steam Eruption
+Leafeon | Sap Sipper | Sappy Seed
+Glaceon | Slush Rush | NONE
+Mamoswine | NONE | Headlong Rush, Mountain Gale
+Probopass | Levitate | NONE
+Dusknoir | Hustle | NONE
+Froslass | NONE | Bitter Malice
+
+
+## Unova
+
+Pokemon | New Ability | New Moves
+-- | -- | --
+Accelgor | Sheer Force | NONE
+Archeops | NONE | NONE
+Cofagrigus | Shadow Shield | NONE
+Cryogonal | NONE | Freezy Frost
+Darmanitan | NONE | Teleport
+Darmanitan-Galar | NONE | Ice Hammer
+Druddigaon | NONE | Dragon Hammer, Roost
+Emboar | NONE | Jump Kick
+Garbodor | Gooey | Earthquake, Fire Punch
+Gothitelle | NONE | Psycho Boost
+Klinklang | Steelworker | Volt Tackle
+Krookodile | NONE | Wicked Blow
+Lilligant | NONE | Recover, Seed Flare, Apple Acid, Power Gem
+Maractus | Grassy Surge | Sappy Seed
+Sawsbuck | NONE | Earthquake, Rock Slide
+Sigilyph | NONE | Esper Wing
+Swoobat | NONE | Esper Wing
+
+
+## Kalos
+
+Pokemon | New Ability | New Moves
+-- | -- | --
+Chesnaught | Iron Barbs | Horn Leech
+Delphox | Magic Guard | Mind Blown
+Pyroar | Adaptability | NONE
+Florges | Natural Cure | NONE
+Pangoro | NONE | Sucker Punch, Wicked Blow
+Aromatisse | Fairy Aura | Sparkly Swirl
+Malamar | NONE | Psycho Boost
+Clawitzer | NONE | Snipe Shot, Origin Pulse
+Heliolisk | NONE | Boomburst
+Tyrantrum | NONE | Accelerock
+Aurorus | NONE | Power Gem, Boomburst, Diamond Storm
+Dedenne | Electric Surge | NONE
+Carbink | NONE | Recover
+Goodra | NONE | Dragon Hammer, Giga Drain, Wish
+Goodra-Hisui | NONE | Dragon Hammer, Giga Drain, Drain Punch
+Gourgeist | Guts | NONE
+Avalugg | Filter | Mountain Gale
+Avalugg-Hisui | Technician | NONE
+Noivern | NONE | Aeroblast
