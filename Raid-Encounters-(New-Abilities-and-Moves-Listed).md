@@ -78,38 +78,33 @@ Snorlax | NONE | Wood Hammer
 
 Pokemon | New Ability | New Moves
 -- | -- | --
-Typhlosion | NONE | NONE
 Feraligatr | Strong Jaw | Aqua Fang, Jaw Lock
 Furret | Adaptability | Extreme Speed
 Noctowl | NONE | Esper Wing, Oblivion Wing
-Ariados | No Guard | NONE
-Lanturn | NONE | NONE
-Togekiss | NONE | NONE
+Ariados | No Guard | Gunk Shot, Megahorn
+Lanturn | NONE | Parabolic Charge
+Togekiss | NONE | Moonblast, Brave Bird, Calm Mind
 Xatu | NONE | Esper Wing
 Ampharos | NONE | Tail Glow, Clanging Scales
 Sudowoodo | Imposter | NONE
-Politoed | NONE | NONE
+Politoed | NONE | Flip Turn
 Jumpluff | Aerilate | NONE
-Espeon | NONE | Fiery Dance
-Umbreon | NONE | NONE
-Honchkrow | NONE | NONE
+Espeon | NONE | Fiery Dance, Teleport
+Umbreon | NONE | Sucker Punch, Knock Off
+Honchkrow | NONE | Knock Off, Dual Wingbeat, Heat Wave
 Farigiraf | Parental Bond | Boomburst
-Forretress | NONE | NONE
 Dunsparce | NONE | No Retreat
-Granbull | Strong Jaw | Jaw Lock, Flare Blitz
-Scizor | NONE | NONE
+Granbull | Strong Jaw | Jaw Lock, Flare Blitz, Hammer Arm
 Shuckle | Solid Rock | NONE
-Heracross | NONE | NONE
+Heracross | NONE | Drill Run, First Impression, Calm Mind
 Magcargo | Simple | No Retreat
 Corsola-Galar | Unburden | NONE
-Octillery | Mega Launcher, Skill Link | Snipe Shot
+Octillery | Mega Launcher | Snipe Shot, Icicle Spear, Pin Missile, Aura Sphere
 Delibird | Snow Warning | Extreme Speed
 Houndoom | NONE | Fiery Wrath
 Kingdra | NONE | Snipe Shot, Dragon Darts
-Donphan | Technician | Rock Blast, Bonemerang
-Stantler | Reckless | Horn Leech
-Hitmontop | NONE | NONE
-Tyranitar | NONE | NONE
+Donphan | Technician | Rock Blast, Bonemerang, Drill Run
+Stantler | Reckless | Horn Leech, Hyper Voice, Play Rough
 
 ## Hoenn
 
