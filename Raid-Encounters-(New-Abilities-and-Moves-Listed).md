@@ -193,23 +193,23 @@ Froslass | NONE | Bitter Malice
 
 Pokemon | New Ability | New Moves
 -- | -- | --
-Accelgor | Sheer Force | NONE
-Archeops | NONE | NONE
+Accelgor | Sheer Force | Taunt
+Archeops | NONE | Brave Bird, Hurricane
 Cofagrigus | Shadow Shield | NONE
 Cryogonal | NONE | Freezy Frost
-Darmanitan | NONE | Teleport
-Darmanitan-Galar | NONE | Ice Hammer
+Darmanitan | NONE | Teleport, Trick Room
+Darmanitan-Galar | NONE | Ice Hammer, Frost Breath
 Druddigaon | NONE | Dragon Hammer, Roost
 Emboar | NONE | Jump Kick
-Garbodor | Gooey | Earthquake, Fire Punch
+Garbodor | Gooey | Earthquake, Fire Punch, Poison Jab, Superpower
 Gothitelle | NONE | Psycho Boost
 Klinklang | Steelworker | Volt Tackle
 Krookodile | NONE | Wicked Blow
 Lilligant | NONE | Recover, Seed Flare, Apple Acid, Power Gem
 Maractus | Grassy Surge | Sappy Seed
 Sawsbuck | NONE | Earthquake, Rock Slide
-Sigilyph | NONE | Esper Wing
-Swoobat | NONE | Esper Wing
+Sigilyph | NONE | Esper Wing, Hurricane 
+Swoobat | NONE | Esper Wing, Hurricane 
 
 
 ## Kalos
