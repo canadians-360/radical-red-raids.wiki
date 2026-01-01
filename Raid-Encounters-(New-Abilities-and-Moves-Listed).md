@@ -13,7 +13,7 @@ Note: Radical regional Pokemon may have new types or moves in its pool not liste
 | Pokemon | New Ability | New Moves | 
 | :--- | :--- | :--- | 
 Venusaur | NONE | Chloroblast
-Charizard | NONE | Draco Barrage, Fire Lash
+Charizard | NONE | Glaive Rush, Fire Lash
 Blastoise | NONE | NONE
 Butterfree | NONE | NONE
 Beedrill | NONE | NONE
@@ -81,7 +81,7 @@ Ariados | No Guard | NONE
 Lanturn | NONE | NONE
 Togekiss | NONE | NONE
 Xatu | NONE | Esper Wing
-Ampharos | NONE | Tail Glow, Draco Barrage
+Ampharos | NONE | Tail Glow, Clanging Scales
 Sudowoodo | Imposter | NONE
 Politoed | NONE | NONE
 Jumpluff | Aerilate | NONE
