@@ -10,6 +10,8 @@ Note: Radical regional Pokemon may have new types or moves in its pool not liste
 * [Sinnoh](#Sinnoh)
 * [Unova](#Unova)
 * [Kalos](#Kalos)
+* [Alola](#Alola)
+* [Galar](#Galar)
 
 ## Kanto
 
@@ -233,3 +235,41 @@ Gourgeist | Guts | NONE
 Avalugg | Filter | Mountain Gale
 Avalugg-Hisui | Technician | NONE
 Noivern | NONE | Aeroblast
+
+
+## Alola
+
+Pokemon | New Ability | New Moves
+-- | -- | --
+Decidueye | Tinted Lens | Thousand Arrows
+Toucannon | NONE | Flare Blitz
+Crabominable | NONE | Ice Shard, Mach Punch
+Lycanroc | NONE | Headlong Rush
+Lycanroc-Midnight | NONE | Head Smash, Sing
+Mudsdale | Tangling Hair | Slack Off
+Shiinotic | NONE | Sparkling Swirl
+Tsareena | NONE | Grav Apple
+Comfey | NONE | Sparkly Swirl
+Oranguru | Psychic Surge | NONE
+Passimian | NONE | Mach Punch, Sucker Punch, Court Change
+Turtonator | Dauntless Shield | NONE
+Togedemaru | Motor Drive | NONE
+Bruxish | NONE | Aqua Fang
+Dhelmise | NONE | Spirit Shackle
+
+
+## Galar
+
+Pokemon | New Ability | New Moves
+-- | -- | --
+Greedent | NONE | Heat Crash, Recycle
+Drednaw | NONE | Flip Turn, Aqua Fang
+Boltund | Intimidate | Ice Fang
+Flapple | NONE | Dragon Energy
+Appletun | NONE | NONE
+Cursola | Unburden | Drain Punch, Head Smash, Swords Dance
+Runerigus | Shadow Shield | NONE
+Alcremie | NONE | Moonblast
+Eiscue | NONE | Frost Breath
+Copperajah | NONE | Double Iron Bash
+
