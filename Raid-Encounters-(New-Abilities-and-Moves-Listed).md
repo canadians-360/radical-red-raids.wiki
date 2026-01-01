@@ -100,7 +100,7 @@ Corsola-Galar | Unburden | NONE
 Octillery | Mega Launcher, Skill Link | Snipe Shot
 Delibird | Snow Warning | Extreme Speed
 Houndoom | NONE | Fiery Wrath
-Kingdra | NONE | Snipe Shot, Draco Barrage
+Kingdra | NONE | Snipe Shot, Dragon Darts
 Donphan | Technician | Rock Blast, Bonemerang
 Stantler | Reckless | Horn Leech
 Hitmontop | NONE | NONE
@@ -121,7 +121,7 @@ Wailord | Huge Power | Noble Roar, Focus Blast
 Claydol | NONE | Shore Up
 Milotic | NONE | Bouncy Bubble
 Sharpedo | NONE | Aqua Fang
-Flygon | Tinted Lens | Draco Barrage, Headlong Rush
+Flygon | Tinted Lens | Dragon Darts, Headlong Rush
 Hariyama | NONE | Drain Punch
 Manectric | Intimidate | NONE
 Camerupt | NONE | Slack Off, Steam Eruption, Magma Storm, Scald
@@ -135,7 +135,7 @@ Plusle | Transistor | Weather Ball, Surf, Knock Off
 Minun | Galvanize | Double-Edge, Extreme Speed, Surf, Knock Off
 Mawile | NONE | Double Iron Bash
 Medicham | NONE | Close Combat
-Alteria | NONE | Draco Barrage, Calm Mind, Brave Bird, Hurricane
+Alteria | NONE | Hyper Voice, Calm Mind, Hurricane
 Dusclops | NONE | Leech Life
 Slaking | NONE | Knock Off, Double-Edge
 Swalot | Magic Guard | NONE
