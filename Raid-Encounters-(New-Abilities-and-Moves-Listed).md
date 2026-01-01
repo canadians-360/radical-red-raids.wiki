@@ -115,7 +115,7 @@ Tyranitar | NONE | NONE
 
 Pokemon | New Ability | New Moves
 -- | -- | --
-Mightyena | Strong Jaw | Psychic Fans, Jaw Lock
+Mightyena | Strong Jaw | Psychic Fangs, Jaw Lock
 Obstagoon | NONE | Pursuit, Sucker Punch
 Shiftry | NONE | Parting Shot
 Ninjask | NONE | First Impression, Sonic Slash, Drill Run
