@@ -232,8 +232,8 @@ Carbink | NONE | Recover
 Goodra | NONE | Dragon Hammer, Giga Drain, Wish
 Goodra-Hisui | NONE | Dragon Hammer, Giga Drain, Drain Punch
 Gourgeist | Guts | NONE
-Avalugg | Filter | Mountain Gale
-Avalugg-Hisui | Technician | NONE
+Avalugg | Filter | Ice Shard, Mountain Gale
+Avalugg-Hisui | Technician | Ice Shard
 Noivern | NONE | Aeroblast
 
 
@@ -263,13 +263,13 @@ Dhelmise | NONE | Spirit Shackle
 Pokemon | New Ability | New Moves
 -- | -- | --
 Greedent | NONE | Heat Crash, Recycle
-Drednaw | NONE | Flip Turn, Aqua Fang
+Drednaw | NONE | Flip Turn, Aqua Fang, Brick Break
 Boltund | Intimidate | Ice Fang
 Flapple | NONE | Dragon Energy
-Appletun | NONE | NONE
-Cursola | Unburden | Drain Punch, Head Smash, Swords Dance
+Appletun | NONE | Leaf Storm
+Cursola | Unburden | Drain Punch, Head Smash, Swords Dance, Poltergeist
 Runerigus | Shadow Shield | NONE
 Alcremie | NONE | Moonblast
-Eiscue | NONE | Frost Breath
+Eiscue | NONE | Frost Breath, Ice Shard
 Copperajah | NONE | Double Iron Bash
 
