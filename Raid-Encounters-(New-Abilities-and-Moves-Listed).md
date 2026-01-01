@@ -48,30 +48,30 @@ Golem (Alola) | Rock Head | Volt Tackle, Heat Crash
 Golem | NONE | Rapid Spin, Headlong Rush
 Rapidash | Speed Boost | Fire Lash
 Slowbro (Galar) | NONE | NONE
-Sirfetch'd | NONE | Sacred Sword
-Dodrio | Rock Head | NONE
-Dewgong | Ice Scales | NONE
+Sirfetch'd | NONE | Sacred Sword, Drill Peck, Brick Break, Roost
+Dodrio | Rock Head | U-Turn
+Dewgong | Ice Scales | Scald
 Muk | Regenerator | NONE
-Muk (Alola) | NONE | Parting Shot
+Muk (Alola) | NONE | Parting Shot, Sucker Punch
 Gengar | Levitate | NONE
 Onix | NONE | NONE
 Hypno | Psychic Surge | NONE
-Kingler | NONE | Ice Hammer, Close Combat
-Electrode | Galvanize | Tri-Attack, Court Change
+Kingler | NONE | Aqua Jet, Iron Head, Ice Hammer, Close Combat
+Electrode | Galvanize | Galvanize - Flash Cannon, Tri-Attack, Court Change, Focus Blast
 Exeggutor (Alola) | Chlorophyll | Weather Ball, Chloroblast
-Hitmonchan | NONE | NONE
-Hitmonlee | NONE | Pyro Ball
-Seaking | Rain Dish | Fishious Rend
+Hitmonchan | NONE | Sucker Punch
+Hitmonlee | NONE | Pyro Ball, Sucker Punch
+Seaking | Rain Dish | Fishious Rend, Aqua Jet
 Mr. Mime (Galar) | NONE | Frost Breath, Freezy Frost
 Scyther | NONE | NONE
 Jynx | Dry Skin | Freezing Glare, Psystrike, Psycho Boost, Aura Sphere
-Pinsir | NONE | Extreme Speed
-Lapras | NONE | Boomburst, Dragon Hammer
-Jolteon | NONE | NONE
-Flareon | Toxic Boost | Sacred Fire
-Omastar | NONE | NONE
+Pinsir | NONE | Extreme Speed, Megahorn
+Lapras | NONE | Boomburst, Dragon Hammer, Wish
+Jolteon | NONE | Spikes
+Flareon | Toxic Boost | Sacred Fire, Stomping Tantrum
+Omastar | NONE | Power Gem
 Kabutops | NONE | Stone Axe, Sacred Sword
-Aerodactyl | NONE | Headlong Rush
+Aerodactyl | NONE | U-turn, Headlong Rush, Brave Bird
 Snorlax | NONE | Wood Hammer
 
 ## Johto
