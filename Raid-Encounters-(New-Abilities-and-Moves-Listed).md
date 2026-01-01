@@ -160,32 +160,33 @@ Pokemon | New Ability | New Moves
 -- | -- | --
 Torterra | Self Sufficient | Shell Smash, Grav Apple, Sleep Powder
 Infernape | NONE | Pyro Ball
-Empoleon | Competitive | Calm Mind, Nasty Plot
-Kricketune | Technician | NONE
-Roserade | NONE | Apple Acid
+Empoleon | Competitive | Calm Mind, Nasty Plot, Roost, Brave Bird
+Kricketune | Technician | Bullet Seed, Pin Missile, Mega Drain, Double Hit
+Roserade | NONE | Draining Kiss, Apple Acid, Silver Wind, Clear Smog
 Rampardos | NONE | Accelerock
 Bastiodon | Dauntless Shield | NONE
-Pachirisu | Prankster | NONE
-Buizel | Technician | Surging Strikes
-Cherrim | NONE | Grav Apple
-Ambipom | NONE | NONE
-Drifblim | NONE | NONE
-Honchkrow | NONE | NONE
-Bronzong | NONE | Psyshield Bash
-Chatot | NONE | Play Rough
-Spiritomb | Intimidate | Parting Shot
-Lucario | NONE | NONE
+Pachirisu | Prankster | Reflect, Play Rough
+Buizel | Technician | Fake Out, Surging Strikes
+Cherrim | NONE | Stun Spore, Grav Apple, X-Scissor
+Ambipom | NONE | Mud Bomb, Quick Attack, Arm Thrust
+Drifblim | NONE | Extrasensory, Strength Sap, Hurricane, Nasty Plot
+Honchkrow | NONE | Knock Off, Dual Wingbeat, Heat Wave
+Bronzong | NONE | Psyshield Bash, Teleport
+Chatot | NONE | Play Rough, Heat Wave
+Spiritomb | Intimidate | Parting Shot, Dark Pulse
+Lucario | NONE | Mach Punch
 Drapion | NONE | Wicked Blow
-Toxicroak | NONE | NONE
-Lumineon | Dazzling | NONE
-Abomasnow | NONE | Mountain Gale
+Toxicroak | NONE | Earth Power, Aura Sphere
+Lumineon | Dazzling | Roost, Defog, Scald
+Abomasnow | NONE | Ice Hammer, Mountain Gale
 Lickilicky | Unaware | NONE
-Magmortar | Mega Launcher, Quick Draw | Magma Storm, Steam Eruption
-Leafeon | Sap Sipper | Sappy Seed
-Glaceon | Slush Rush | NONE
+Magmortar | Mega Launcher | Aura Sphere, Dragon Pulse, Dark Pulse, Terrain Pulse
+Magmortar(2) | Quick Draw | Magma Storm, Steam Eruption, Scald, Meteor Beam
+Leafeon | Sap Sipper | Sappy Seed, Jump Kick, Stomping Tantrum
+Glaceon | Slush Rush | Earth Power, Aura Sphere
 Mamoswine | NONE | Headlong Rush, Mountain Gale
 Probopass | Levitate | NONE
-Dusknoir | Hustle | NONE
+Dusknoir | Hustle | Hammer Arm, Dynamic Punch, Shadow Claw, Close Combat
 Froslass | NONE | Bitter Malice
 
 
