@@ -28,6 +28,7 @@ These are Pokemon that have been given a "regional" form to account for a new ty
 | Meganium | Grass | Fairy | Overgrow, Triage (H) | 80 | 82 | 100 | 103 | 110 | 80 | 555 |
 | Mismagius | Ghost | Fairy | Levitate, Levitate (H) | 70 | 60 | 70 | 105 | 105 | 105 | 515 |
 | Pincurchin | Electric | Water | Lightning Rod, Electric Surge (H) | 68 | 81 | 95 | 101 | 85 | 15 | 445 |
+| Raichu | Electric | Normal | Static, Lightning Rod (H) | 70 | 100 | 55 | 100 | 80 | 110 | 515 |
 | Rapidash | Fire | Fairy | Reckless, Flash Fire, Flame Body (H) | 65 | 100 | 70 | 60 | 80 | 125 | 500 |
 | Samurott | Water | Steel | Torrent, Shell Armor (H) | 95 | 108 | 85 | 108 | 70 | 90 | 556 |
 | Sceptile | Grass | Dragon | Overgrow, Technician (H) | 70 | 105 | 65 | 85 | 85 | 120 | 530 |
@@ -81,6 +82,8 @@ These are Pokemon that have been given a "regional" form to account for a new ty
 **Mismagius**: Moonblast (level 70) and Poltergeist (via tutor).
 
 **Pincurchin**: Recover (level 30), Scald (level 38) and Bouncy Bubble (level 63).
+
+**Raichu**: Thunderclap (level 1), Hyper Voice (via TM)
 
 **Rapidash**: Fire Lash (level 1) and Jump Kick (level 55).
 
