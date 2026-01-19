@@ -1,5 +1,5 @@
 # Full Radical Raid List
-Lists all Pokemon that have `radical` raids. If the Pokemon has an ability or move it normally does not have access to it should be listed here. 
+Lists all Pokemon that have `radical` raids. If the Pokemon has an ability or move it normally does not have access to it should be listed here.
 
 Note: Radical regional Pokemon may have new types or moves in its pool not listed here.
 
@@ -15,18 +15,19 @@ Note: Radical regional Pokemon may have new types or moves in its pool not liste
 
 ## Kanto
 
-| Pokemon | New Ability | New Moves | 
-| :--- | :--- | :--- | 
+| Pokemon | New Ability | New Moves |
+| :--- | :--- | :--- |
 Venusaur | NONE | Chloroblast
 Charizard | NONE | Glaive Rush, Fire Lash
 Blastoise | NONE | Shell Smash
 Butterfree | NONE | Air Cutter
-Beedrill | NONE |  Megahorn, Gunk Shot
+Beedrill | NONE | Megahorn, Gunk Shot
 Pidgeot | NONE | Focus Blast, Hyper Voice
 Fearow | Technician | Double Hit, Brave Bird
 Arbok | Strong Jaw | Jaw Lock
 Pikachu | NONE | Zippy Zap
 Raichu | NONE | Calm Mind
+Raichu (Radical) | Electric / Normal | Hyper Voice, Thunderclap
 Sandslash | NONE | Spiky Shield
 Sandslash (Alola) | Ice Scales | Spikes, Spiky Shield, Ice Shard
 Clefable | NONE | Light of Ruin
@@ -56,10 +57,10 @@ Gengar | Levitate | NONE
 Onix | NONE | NONE
 Hypno | Psychic Surge | NONE
 Kingler | NONE | Aqua Jet, Iron Head, Ice Hammer, Close Combat
-Electrode | Galvanize | Galvanize - Flash Cannon, Tri-Attack, Court Change, Focus Blast
+Electrode | Galvanize | Galvanize – Flash Cannon, Tri-Attack, Court Change, Focus Blast
 Exeggutor (Alola) | Chlorophyll | Weather Ball, Chloroblast
 Hitmonchan | NONE | Sucker Punch
-Hitmonlee | NONE | Pyro Ball, Sucker Punch
+Hitmonlee | NONE | Aqua Step
 Seaking | Rain Dish | Fishious Rend, Aqua Jet
 Mr. Mime (Galar) | NONE | Frost Breath, Freezy Frost
 Scyther | NONE | NONE
@@ -70,8 +71,11 @@ Jolteon | NONE | Spikes
 Flareon | Toxic Boost | Sacred Fire, Stomping Tantrum
 Omastar | NONE | Power Gem
 Kabutops | NONE | Stone Axe, Sacred Sword
-Aerodactyl | NONE | U-turn, Headlong Rush, Brave Bird
+Aerodactyl | NONE | U-Turn, Headlong Rush, Brave Bird
 Snorlax | NONE | Wood Hammer
+Articuno | NONE | Haze, Bleakwind Storm
+Steelix | NONE | Spin Out, Supercell Slam
+Weezing | Toxic Debris | Sludge Bomb, Flamethrower, Haze, Will-O-Wisp
 
 ## Johto
 
@@ -93,7 +97,7 @@ Umbreon | NONE | Sucker Punch, Knock Off
 Honchkrow | NONE | Knock Off, Dual Wingbeat, Heat Wave
 Farigiraf | Parental Bond | Boomburst
 Dunsparce | NONE | No Retreat
-Granbull | Strong Jaw | Jaw Lock, Flare Blitz, Hammer Arm
+Granbull | Strong Jaw | Raging Bull
 Shuckle | Solid Rock | NONE
 Heracross | NONE | Drill Run, First Impression, Calm Mind
 Magcargo | Simple | No Retreat
@@ -103,15 +107,15 @@ Delibird | Snow Warning | Extreme Speed
 Houndoom | NONE | Fiery Wrath
 Kingdra | NONE | Snipe Shot, Dragon Darts
 Donphan | Technician | Rock Blast, Bonemerang, Drill Run
-Stantler | Reckless | Horn Leech, Hyper Voice, Play Rough
+Stantler | Reckless | Horn Leech, Hyper Voice
 
 ## Hoenn
 
 Pokemon | New Ability | New Moves
 -- | -- | --
-Mightyena | Strong Jaw | Psychic Fangs, Jaw Lock
+Mightyena | Strong Jaw | Baddy Bad
 Obstagoon | NONE | Pursuit, Sucker Punch
-Shiftry | NONE | Parting Shot
+Shiftry | NONE | Ceaseless Edge
 Ninjask | NONE | First Impression, Sonic Slash, Drill Run
 Swellow | Aerilate | Boomburst
 Breloom | NONE | Spore
@@ -120,16 +124,16 @@ Wailord | Huge Power | Noble Roar, Focus Blast
 Claydol | NONE | Shore Up
 Milotic | NONE | Bouncy Bubble
 Sharpedo | NONE | Aqua Fang
-Flygon | Tinted Lens | Dragon Darts, Headlong Rush
+Flygon | Tinted Lens | Sandsear Storm
 Hariyama | NONE | Drain Punch
 Manectric | Intimidate | NONE
-Camerupt | NONE | Slack Off, Steam Eruption, Magma Storm, Scald
+Camerupt | NONE | Hydro Steam, Magma Storm
 Walrein | Fur Coat | Baby-Doll Eyes, Scald
 Cacturne | Sand Rush | Knock Off
 Glalie | Refrigerate | Quick Attack, Fake Out, Hyper Voice
-Lunatone | NONE | Photon Geyser
+Lunatone | NONE | Lumina Crash, Photon Geyser
 Solrock | NONE | Photon Geyser, Flare Blitz
-Grumpig | NONE | Slack Off
+Grumpig | NONE | Glitzy Glow, Slack Off
 Plusle | Transistor | Weather Ball, Surf, Knock Off
 Minun | Galvanize | Double-Edge, Extreme Speed, Surf, Knock Off
 Mawile | NONE | Double Iron Bash
@@ -144,7 +148,7 @@ Seviper | Merciless | Gunk Shot, Hypnosis, Power Whip, Ice Fang
 Zangoose | Tough Claws | Fake Out
 Castform | NONE | Frost Breath
 Cradily | NONE | Power Gem, Sappy Seed
-Armaldo | NONE | First Impression
+Armaldo | Skill Link | Pin Missile
 Gardevoir | NONE | Ice Beam, Aura Sphere, Recover
 Metagross | NONE | Psyshield Bash
 
@@ -154,7 +158,7 @@ Pokemon | New Ability | New Moves
 -- | -- | --
 Torterra | Self Sufficient | Shell Smash, Grav Apple, Sleep Powder
 Infernape | NONE | Pyro Ball
-Empoleon | Competitive | Calm Mind, Nasty Plot, Roost, Brave Bird
+Empoleon | Competitive | Make It Rain
 Kricketune | Technician | Bullet Seed, Pin Missile, Mega Drain, Double Hit
 Roserade | NONE | Draining Kiss, Apple Acid, Silver Wind, Clear Smog
 Rampardos | NONE | Accelerock
@@ -165,7 +169,7 @@ Cherrim | NONE | Stun Spore, Grav Apple, X-Scissor
 Ambipom | NONE | Mud Bomb, Quick Attack, Arm Thrust
 Drifblim | NONE | Extrasensory, Strength Sap, Hurricane, Nasty Plot
 Honchkrow | NONE | Knock Off, Dual Wingbeat, Heat Wave
-Bronzong | NONE | Psyshield Bash, Teleport
+Bronzong | NONE | Spin Out, Teleport
 Chatot | NONE | Play Rough, Heat Wave
 Spiritomb | Intimidate | Parting Shot, Dark Pulse
 Lucario | NONE | Mach Punch
@@ -182,7 +186,6 @@ Mamoswine | NONE | Headlong Rush, Mountain Gale
 Probopass | Levitate | NONE
 Dusknoir | Hustle | Hammer Arm, Dynamic Punch, Shadow Claw, Close Combat
 Froslass | NONE | Bitter Malice
-
 
 ## Unova
 
@@ -201,11 +204,12 @@ Gothitelle | NONE | Psycho Boost
 Klinklang | Steelworker | Volt Tackle
 Krookodile | NONE | Wicked Blow
 Lilligant | NONE | Recover, Seed Flare, Apple Acid, Power Gem
-Maractus | Grassy Surge | Sappy Seed
+Maractus | Grassy Surge | Flower Trick, Sappy Seed
 Sawsbuck | NONE | Earthquake, Rock Slide
-Sigilyph | NONE | Esper Wing, Hurricane 
-Swoobat | NONE | Esper Wing, Hurricane 
-
+Sigilyph | NONE | Esper Wing, Hurricane
+Swoobat | NONE | Esper Wing, Hurricane
+Carracosta | NONE | Salt Cure, Wave Crash
+Whiscash | Water Bubble | Wave Crash
 
 ## Kalos
 
@@ -231,7 +235,6 @@ Avalugg | Filter | Ice Shard, Mountain Gale
 Avalugg-Hisui | Technician | Ice Shard
 Noivern | NONE | Aeroblast
 
-
 ## Alola
 
 Pokemon | New Ability | New Moves
@@ -240,18 +243,17 @@ Decidueye | Tinted Lens | Thousand Arrows
 Toucannon | NONE | Flare Blitz
 Crabominable | NONE | Ice Shard, Mach Punch
 Lycanroc | NONE | Headlong Rush
-Lycanroc-Midnight | NONE | Head Smash, Sing
+Lycanroc-Midnight | NONE | Stone Axe, Head Smash, Sing
 Mudsdale | Tangling Hair | Slack Off
 Shiinotic | NONE | Sparkling Swirl
 Tsareena | NONE | Grav Apple
 Comfey | NONE | Sparkly Swirl
 Oranguru | Psychic Surge | NONE
 Passimian | NONE | Mach Punch, Sucker Punch, Court Change
-Turtonator | Dauntless Shield | NONE
+Turtonator | Dauntless Shield | Armor Cannon, Burning Bulwark
 Togedemaru | Motor Drive | NONE
 Bruxish | NONE | Aqua Fang
 Dhelmise | NONE | Spirit Shackle
-
 
 ## Galar
 
@@ -267,4 +269,27 @@ Runerigus | Shadow Shield | NONE
 Alcremie | NONE | Moonblast
 Eiscue | NONE | Frost Breath, Ice Shard
 Copperajah | NONE | Double Iron Bash
+Araquanid | NONE | Wave Crash, Lunge, Leech Life, Entrainment
+Bellibolt | NONE | Electroweb, Rising Voltage, Surf, Teleport
+Cetitan | NONE | Rock Smash, Stealth Rock, Frost Breath, Strength
+Espathra | NONE | Future Sight, Acrobatics
+Forretress | NONE | Spin Out
+Furfrou | NONE | Body Slam, Stomping Tantrum, Play Rough
+Galvantula | NONE | Thunder Cage
+Kilowattrel | NONE | Defog, Rising Voltage, Steel Wing, Heat Wave
+Klawf | NONE | Body Press, Superpower, Rock Polish, Strength
+Lokix | NONE | Dual Chop, Triple Axel
+Oinkologne | NONE | Earthquake, Snarl
+Orthworm | NONE | Superpower, Dragon Tail, Strength
+Pawmot | NONE | Drain Punch, Strength, Power-Up Punch
+Revavroom | NONE | U-Turn, Flame Charge, Stealth Rock
+Scolipede | NONE | Mortal Spin, Gunk Shot
+Scovillain | NONE | Taunt, Solar Blade, Scorching Sands, Flame Charge
+Scream Tail | Tangling Hair | NONE
+Seismitoad | NONE | Wave Crash
+Squawkabilly | NONE | Defog, Pluck, Acrobatics
+Stonjourner | Rocky Payload | Stone Edge, Heat Crash, Earthquake, Superpower
+Tinkaton | Steely Spirit | Gigaton Hammer, Play Rough, Ice Hammer, Knock Off
+Toedscruel | NONE | Power Gem
+Wugtrio | NONE | Earthquake, Scald, Ice Spinner
 
