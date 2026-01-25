@@ -57,7 +57,7 @@ Gengar | Levitate | NONE
 Onix | NONE | NONE
 Hypno | Psychic Surge | NONE
 Kingler | NONE | Aqua Jet, Iron Head, Ice Hammer, Close Combat
-Electrode | Galvanize | Galvanize – Flash Cannon, Tri-Attack, Court Change, Focus Blast
+Electrode | Galvanize | Flash Cannon, Tri-Attack, Court Change, Focus Blast
 Exeggutor (Alola) | Chlorophyll | Weather Ball, Chloroblast
 Hitmonchan | NONE | Sucker Punch
 Hitmonlee | NONE | Aqua Step
