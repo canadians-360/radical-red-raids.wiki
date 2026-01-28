@@ -47,7 +47,7 @@ Victreebel | NONE | Gunk Shot
 Tentacruel | NONE | Nasty Plot
 Golem (Alola) | Rock Head | Volt Tackle, Heat Crash, Head Smash
 Golem | NONE | Rapid Spin, Headlong Rush, Head Smash
-Rapidash | Speed Boost | Fire Lash, Jump Kick
+Rapidash | Blazing Soul | Fire Lash, Jump Kick
 Sirfetch'd | NONE | Sacred Sword, Drill Peck, Brick Break, Roost
 Dodrio | Rock Head | U-Turn
 Dewgong | Ice Scales | Scald
@@ -76,6 +76,8 @@ Snorlax | NONE | Wood Hammer
 Articuno | NONE | Haze, Bleakwind Storm
 Steelix | NONE | Spin Out, Supercell Slam
 Weezing | Toxic Debris | Sludge Bomb, Flamethrower, Haze, Will-O-Wisp
+Marowak | Bone Zone | Bonemerang
+Tauros | Bull Rush | Raging Bull
 
 ## Johto
 
@@ -98,6 +100,7 @@ Honchkrow | NONE | Knock Off, Dual Wingbeat, Heat Wave
 Farigiraf | Parental Bond | Boomburst
 Dunsparce | NONE | No Retreat
 Granbull | Strong Jaw | Raging Bull
+Granbull (2) | Bull Rush | Raging Bull
 Shuckle | Solid Rock | NONE
 Heracross | NONE | Drill Run, First Impression, Calm Mind
 Magcargo | Simple | No Retreat
@@ -108,6 +111,7 @@ Houndoom | NONE | Fiery Wrath
 Kingdra | NONE | Snipe Shot, Dragon Darts
 Donphan | Technician | Rock Blast, Bonemerang, Drill Run
 Stantler | Reckless | Horn Leech, Hyper Voice
+Typhlosion | Blazing Soul | Eruption, Flamethrower
 
 ## Hoenn
 
@@ -145,18 +149,22 @@ Swalot | Magic Guard | NONE
 Exploud | Punk Rock | Overdrive
 Banette | NONE | Poltergeist, Double Edge
 Seviper | Merciless | Gunk Shot, Hypnosis, Power Whip, Ice Fang
+Seviper (2) | Fatal Precision | Gunk Shot, Hypnosis, Power Whip, Ice Fang
 Zangoose | Tough Claws | Fake Out
 Castform | NONE | Frost Breath
 Cradily | NONE | Power Gem, Sappy Seed
 Armaldo | Skill Link | Pin Missile
 Gardevoir | NONE | Ice Beam, Aura Sphere, Recover
 Metagross | NONE | Psyshield Bash
+Blaziken | Striker | Triple Arrows, Dual Chop, Power Up Punch
+Delcatty | Feline Prowess | Draining Kiss, Alluring Voice
 
 ## Sinnoh
 
 Pokemon | New Ability | New Moves
 -- | -- | --
-Torterra | Self Sufficient | Shell Smash, Grav Apple, Sleep Powder
+Torterra | Rock Head | Shell Smash, Head Smash
+Torterra (2) | Self Sufficient | Shell Smash, Grav Apple, Sleep Powder
 Infernape | NONE | Pyro Ball
 Empoleon | Competitive | Make It Rain
 Kricketune | Technician | Bullet Seed, Pin Missile, Mega Drain, Double Hit
@@ -210,6 +218,10 @@ Sigilyph | NONE | Esper Wing, Hurricane
 Swoobat | NONE | Esper Wing, Hurricane
 Carracosta | NONE | Salt Cure, Wave Crash
 Whiscash | Water Bubble | Wave Crash
+Heatmor | Fatal Precision | Dynamic Punch, Stone Edge, Power Whip
+Simipour | Sage Power | NONE
+Simisage | Sage Power | NONE
+Simisear | Sage Power | NONE
 
 ## Kalos
 
@@ -234,17 +246,21 @@ Gourgeist | Guts | NONE
 Avalugg | Filter | Ice Shard, Mountain Gale
 Avalugg-Hisui | Technician | Ice Shard
 Noivern | NONE | Aeroblast
+Meowstic M & F | Feline Prowess | Mystical Fire
 
 ## Alola
 
 Pokemon | New Ability | New Moves
 -- | -- | --
 Decidueye | Tinted Lens | Thousand Arrows
+Decidueye Hisui | Striker | NONE
+Decidueye Hisui 2 | Quill Rush | Thousand Arrows
 Toucannon | NONE | Flare Blitz
 Crabominable | NONE | Ice Shard, Mach Punch
 Lycanroc | NONE | Headlong Rush
 Lycanroc-Midnight | NONE | Stone Axe, Head Smash, Sing
 Mudsdale | Tangling Hair | Slack Off
+Mudsdale (2) | Striker | Slack Off
 Shiinotic | NONE | Sparkling Swirl
 Tsareena | NONE | Grav Apple
 Comfey | NONE | Sparkly Swirl
@@ -254,6 +270,8 @@ Turtonator | Dauntless Shield | Armor Cannon, Burning Bulwark
 Togedemaru | Motor Drive | NONE
 Bruxish | NONE | Aqua Fang
 Dhelmise | NONE | Spirit Shackle
+Drampa | Fatal Precision | NONE
+Marowak Alolan | Bone Zone | NONE
 
 ## Galar
 
@@ -292,4 +310,13 @@ Stonjourner | Rocky Payload | Stone Edge, Heat Crash, Earthquake, Superpower
 Tinkaton | Steely Spirit | Gigaton Hammer, Play Rough, Ice Hammer, Knock Off
 Toedscruel | NONE | Power Gem
 Wugtrio | NONE | Earthquake, Scald, Ice Spinner
+Centiskorch | Mountaineer | NONE
+Coalossal | Mountaineer | Burning Bulwark, Hydro Steam, Flash Cannon
+
+## Paldea
+Pokemon | New Ability | New Moves
+-- | -- | --
+Brute Bonnet | Poison Heal | Leaf Blade, Earthquake, Grassy Glide, Knock Off
+Ceruledge | Sharpness | NONE
+
 
