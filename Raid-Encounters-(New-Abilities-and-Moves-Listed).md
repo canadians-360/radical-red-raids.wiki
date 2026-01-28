@@ -56,6 +56,7 @@ Muk (Alola) | NONE | Parting Shot, Sucker Punch
 Gengar | Levitate | NONE
 Onix | NONE | NONE
 Hypno | Psychic Surge | NONE
+Hypno (2) | Bad Dreams | Dark Void, Aura Sphere
 Kingler | NONE | Aqua Jet, Iron Head, Ice Hammer, Close Combat
 Electrode | Galvanize | Flash Cannon, Tri-Attack, Court Change, Focus Blast
 Exeggutor (Alola) | Chlorophyll | Weather Ball, Chloroblast
@@ -257,7 +258,7 @@ Decidueye Hisui | Striker | NONE
 Decidueye Hisui 2 | Quill Rush | Thousand Arrows
 Toucannon | NONE | Flare Blitz
 Crabominable | NONE | Ice Shard, Mach Punch
-Lycanroc | NONE | Headlong Rush
+Lycanroc | Inner Focus | Headlong Rush
 Lycanroc-Midnight | NONE | Stone Axe, Head Smash, Sing
 Mudsdale | Tangling Hair | Slack Off
 Mudsdale (2) | Striker | Slack Off
@@ -312,6 +313,7 @@ Toedscruel | NONE | Power Gem
 Wugtrio | NONE | Earthquake, Scald, Ice Spinner
 Centiskorch | Mountaineer | NONE
 Coalossal | Mountaineer | Burning Bulwark, Hydro Steam, Flash Cannon
+Polteageist | Heatproof | NONE
 
 ## Paldea
 Pokemon | New Ability | New Moves
