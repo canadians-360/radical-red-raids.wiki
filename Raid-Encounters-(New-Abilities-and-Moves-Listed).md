@@ -56,7 +56,7 @@ Muk (Alola) | NONE | Parting Shot, Sucker Punch
 Gengar | Levitate | NONE
 Onix | NONE | NONE
 Hypno | Psychic Surge | NONE
-Hypno (2) | Bad Dreams | Dark Void, Aura Sphere
+Hypno (2) | Bad Dreams | Aura Sphere
 Kingler | NONE | Aqua Jet, Iron Head, Ice Hammer, Close Combat
 Electrode | Galvanize | Flash Cannon, Tri-Attack, Court Change, Focus Blast
 Exeggutor (Alola) | Chlorophyll | Weather Ball, Chloroblast
