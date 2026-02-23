@@ -10,6 +10,6 @@ You can adjust the frequency of raids by increasing or lowering the `weight` wit
 
 ```
 "additions": {
-    "weight": 4.0 //Weight of special raids, normal base weights are 20, default: 4
+    "weight": 1.0 //Multiplier Weight of special raids, normal base weights are 20, radical raids are base 5
 },
 ```
